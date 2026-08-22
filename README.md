@@ -1,5 +1,8 @@
 # bookscrape
 
+[![tests](https://github.com/xuexuennnn/bookscrape/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/xuexuennnn/bookscrape/actions/workflows/test.yml)
+
+
 Scrape [books.toscrape.com](https://books.toscrape.com) into structured CSV, JSON, or
 JSON Lines.
 
